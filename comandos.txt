@@ -1,0 +1,8 @@
+1. git init: inicializar un repositorio
+
+PARA REVISAR CAMBIOSrREGISTROS:
+git satus / git log
+
+estos pasos se repiten a lo largo de proyecto
+2. git add.
+git coomit -m "Iniciando proyecto ABP"

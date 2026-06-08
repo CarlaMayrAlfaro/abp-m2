@@ -1,0 +1,10 @@
+console.log("Nombre:", nombre);
+console.log("Edad:", edad);
+console.log("IMC:", imc);
+console.log("Estado:", estado);
+console.log("Notas:", notas);
+console.log("Primera nota:", notas[0]);
+let ultimoIndice = notas.length - 1;
+console.log("Última nota:", notas[ultimoIndice]);
+console.log("Calle:", direccion.calle);
+console.log("Número casa:", direccion["numero"]);
